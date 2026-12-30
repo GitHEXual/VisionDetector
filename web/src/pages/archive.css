@@ -1,0 +1,63 @@
+.dash.dash--archive {
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.archiveStage {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 10, 10, 0.62);
+  backdrop-filter: blur(14px);
+  overflow: hidden;
+}
+
+.archivePlayer {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 240px;
+  background: #050505;
+}
+
+.archivePlayer video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  background: #000;
+}
+
+.archivePlayerEmpty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.45);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.archiveToolbar select {
+  min-width: 220px;
+}
+
+@media (max-width: 980px) {
+  .dash.dash--archive {
+    height: auto;
+    max-height: none;
+    overflow: auto;
+  }
+
+  .archivePlayer {
+    min-height: 220px;
+    aspect-ratio: 16 / 9;
+  }
+}

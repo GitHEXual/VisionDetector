@@ -1,0 +1,15 @@
+{
+  "name": "turnpike-web",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Turnpike Web — TypeScript SPA и Node API",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix web",
+    "dev": "npm run dev --prefix server",
+    "dev:web": "npm run dev --prefix web",
+    "build": "npm run build --prefix web && npm run build --prefix server",
+    "start": "npm run start --prefix server",
+    "test": "npm run test --prefix server",
+    "lint": "npm run lint --prefix web && npm run lint --prefix server"
+  }
+}

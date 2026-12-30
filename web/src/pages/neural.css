@@ -1,0 +1,748 @@
+.dash--neural {
+  gap: 20px;
+}
+
+.neuralHero {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.neuralHeroTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.neuralKicker {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.neuralLead {
+  max-width: 78ch;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.neuralLive {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 10, 10, 0.62);
+  color: rgba(255, 255, 255, 0.62);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.neuralLive i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.neuralLive.is-on {
+  border-color: rgba(255, 107, 53, 0.45);
+  color: #ffb087;
+}
+
+.neuralLive.is-on i {
+  background: var(--accent);
+  box-shadow: 0 0 10px rgba(255, 107, 53, 0.7);
+}
+
+.neuralStats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 10, 10, 0.62);
+  backdrop-filter: blur(14px);
+}
+
+.neuralStat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 18px 20px 16px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neuralStat:last-child {
+  border-right: 0;
+}
+
+.neuralStat span,
+.neuralStat em {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.neuralStat em {
+  overflow: hidden;
+  font-style: normal;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  line-height: 1.35;
+}
+
+.neuralStat strong {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--paper);
+  font-size: clamp(26px, 2.4vw, 34px);
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.neuralStat:first-child strong {
+  font-size: clamp(20px, 1.7vw, 28px);
+  line-height: 1.12;
+}
+
+.neuralStat strong small {
+  color: rgba(255, 255, 255, 0.42);
+  font-size: 0.52em;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.neuralTabs {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.28);
+}
+
+.neuralTab {
+  min-height: 42px;
+  min-width: 128px;
+  padding: 0 16px;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.55);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.neuralTab:hover {
+  color: var(--paper);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.neuralTab.is-active {
+  color: var(--paper);
+  background: rgba(255, 107, 53, 0.16);
+  box-shadow: inset 0 -1px 0 rgba(255, 107, 53, 0.55);
+}
+
+.neuralSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.neuralSectionHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.neuralSectionHead h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+}
+
+.neuralSectionHead p,
+.neuralSectionHead span {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+}
+
+.neuralSectionHead span {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.neuralGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.neuralCard,
+.neuralManageCard,
+.neuralScenario {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 10, 10, 0.62);
+  backdrop-filter: blur(14px);
+}
+
+.neuralCard {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+  gap: 12px;
+  min-height: 268px;
+  padding: 18px 18px 16px;
+  transition:
+    border-color 0.16s ease,
+    background 0.16s ease;
+}
+
+.neuralCard:hover {
+  border-color: rgba(255, 255, 255, 0.24);
+  background: rgba(16, 16, 16, 0.72);
+}
+
+.neuralCard.is-on {
+  border-color: rgba(255, 107, 53, 0.34);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.neuralCardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.neuralCardIcon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border: 1px solid rgba(255, 107, 53, 0.35);
+  background: rgba(255, 107, 53, 0.1);
+  color: #ffb087;
+}
+
+.neuralIcon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.neuralModel,
+.neuralCount {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.48);
+  white-space: nowrap;
+}
+
+.neuralCard h3,
+.neuralManageBody h3,
+.neuralScenarioBody h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.neuralCard h3 {
+  min-height: 2.5em;
+}
+
+.neuralCard p,
+.neuralManageBody p,
+.neuralScenarioBody p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.neuralCard p {
+  display: -webkit-box;
+  min-height: 4.35em;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+.neuralMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.neuralStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.neuralStatus i {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.neuralStatus--on {
+  color: #ffb087;
+}
+
+.neuralStatus--on i {
+  background: var(--accent);
+  box-shadow: 0 0 8px rgba(255, 107, 53, 0.55);
+}
+
+.neuralAction {
+  width: 100%;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.neuralCard.is-on .neuralAction {
+  border-color: rgba(255, 107, 53, 0.4);
+  color: #ffb087;
+}
+
+.neuralAction:disabled {
+  opacity: 0.72;
+  cursor: default;
+}
+
+.neuralAction:not(:disabled) {
+  cursor: pointer;
+}
+
+.neuralAction:not(:disabled):hover {
+  border-color: rgba(255, 107, 53, 0.55);
+  color: #ffb087;
+}
+
+.neuralAction--primary {
+  border-color: rgba(255, 107, 53, 0.65);
+  background: linear-gradient(180deg, rgba(255, 107, 53, 0.28), rgba(255, 107, 53, 0.12));
+  color: var(--paper);
+}
+
+.neuralConnect {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.neuralConnectGrid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.2fr);
+  gap: 14px;
+}
+
+.neuralDropCard,
+.neuralModelRow,
+.neuralEmpty {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 10, 10, 0.62);
+  backdrop-filter: blur(14px);
+}
+
+.neuralDropCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+}
+
+.neuralDrop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 168px;
+  padding: 22px 18px;
+  border: 1px dashed rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.02);
+  cursor: pointer;
+}
+
+.neuralDrop input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.neuralDrop.is-drag,
+.neuralDrop.is-ready,
+.neuralDrop:hover {
+  border-color: rgba(255, 107, 53, 0.55);
+  background: rgba(255, 107, 53, 0.08);
+}
+
+.neuralDropKicker,
+.neuralDrop em,
+.neuralField span,
+.neuralConnectHint,
+.neuralModelRowTop span,
+.neuralModelRow p {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.neuralDrop strong {
+  color: var(--paper);
+  font-size: 22px;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+}
+
+.neuralDrop em,
+.neuralModelRow p,
+.neuralConnectHint {
+  font-style: normal;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  line-height: 1.4;
+}
+
+.neuralField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.neuralField input {
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--paper);
+  font-size: 15px;
+  outline: none;
+}
+
+.neuralField input:focus {
+  border-color: rgba(255, 107, 53, 0.55);
+}
+
+.neuralFormError {
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 77, 77, 0.35);
+  background: rgba(255, 77, 77, 0.08);
+  color: #ff8a8a;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.neuralConnectActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.neuralConnectHint {
+  margin: 0;
+}
+
+.neuralModelList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.neuralEmpty {
+  padding: 22px 18px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.neuralModelRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+}
+
+.neuralModelRow.is-on {
+  border-color: rgba(255, 107, 53, 0.34);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.neuralModelRowBody {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.neuralModelRowTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.neuralModelRow h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.neuralModelRow p {
+  margin: 0;
+}
+
+.neuralModelRowActions {
+  display: flex;
+  gap: 8px;
+}
+
+.neuralAction--inline {
+  width: auto;
+  min-width: 132px;
+  flex: 0 0 auto;
+}
+
+.neuralManageList,
+.neuralScenarioList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.neuralManageCard,
+.neuralScenario {
+  display: grid;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+}
+
+.neuralManageCard {
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+}
+
+.neuralScenario {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+
+.neuralManageCard.is-on,
+.neuralScenario.is-on {
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.neuralManageBody,
+.neuralScenarioBody {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.neuralScenarioMeta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+  margin: 6px 0 0;
+}
+
+.neuralScenarioMeta div {
+  min-width: 0;
+}
+
+.neuralScenarioMeta dt {
+  margin-bottom: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.neuralScenarioMeta dd {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.neuralToggle {
+  position: relative;
+  width: 42px;
+  height: 24px;
+  flex: 0 0 auto;
+}
+
+.neuralToggle input {
+  position: absolute;
+  opacity: 0;
+}
+
+.neuralToggle span {
+  display: block;
+  width: 42px;
+  height: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.neuralToggle span::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 14px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.neuralToggle input:checked + span {
+  border-color: rgba(255, 107, 53, 0.55);
+  background: rgba(255, 107, 53, 0.16);
+}
+
+.neuralToggle input:checked + span::after {
+  left: 22px;
+  background: var(--accent);
+}
+
+.neuralToggle input:disabled + span {
+  opacity: 0.7;
+}
+
+@media (max-width: 1100px) {
+  .neuralStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .neuralStat:nth-child(2) {
+    border-right: 0;
+  }
+
+  .neuralStat:nth-child(1),
+  .neuralStat:nth-child(2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+@media (max-width: 980px) {
+  .neuralHeroTop,
+  .neuralSectionHead {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .neuralConnectGrid,
+  .neuralConnectActions,
+  .neuralModelRow {
+    grid-template-columns: 1fr;
+  }
+
+  .neuralModelRowActions {
+    width: 100%;
+  }
+
+  .neuralModelRow .neuralAction {
+    width: 100%;
+  }
+
+  .neuralTabs {
+    width: 100%;
+  }
+
+  .neuralTab {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .neuralManageCard,
+  .neuralScenario {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .neuralManageCard .neuralStatus,
+  .neuralManageCard .neuralAction,
+  .neuralScenario .neuralAction {
+    grid-column: 2;
+    justify-self: stretch;
+  }
+
+  .neuralManageCard .neuralAction,
+  .neuralScenario .neuralAction {
+    width: 100%;
+  }
+
+  .neuralScenarioMeta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .neuralStats {
+    grid-template-columns: 1fr;
+  }
+
+  .neuralStat,
+  .neuralStat:nth-child(2) {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .neuralStat:last-child {
+    border-bottom: 0;
+  }
+}

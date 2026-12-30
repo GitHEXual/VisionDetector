@@ -1,0 +1,13 @@
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*.local
+
+/data/
+**/users.json
+**/sessions.json
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,44 @@
+export class TurnpikeError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "TurnpikeError";
+  }
+}
+
+export class AuthenticationError extends TurnpikeError {
+  constructor(message: string) {
+    super(message);
+    this.name = "AuthenticationError";
+  }
+}
+
+export class AuthorizationRequired extends TurnpikeError {
+  constructor(message = "Нет авторизации") {
+    super(message);
+    this.name = "AuthorizationRequired";
+  }
+}
+
+export class ExternalApiError extends TurnpikeError {
+  statusCode: number;
+  constructor(message: string, statusCode = 502) {
+    super(message);
+    this.name = "ExternalApiError";
+    this.statusCode = statusCode;
+  }
+}
+
+export class TransientExternalApiError extends ExternalApiError {
+  constructor(
+    message = "Сервис временно ответил ошибкой. Страница перезагрузится автоматически.",
+    statusCode = 503,
+  ) {
+    super(message, statusCode);
+    this.name = "TransientExternalApiError";
+  }
+}
+
+export function isTransientNullReferenceApiError(text: string | null | undefined): boolean {
+  if (!text) return false;
+  return String(text).toLowerCase().includes("object reference not set to an instance of an object");
+}
